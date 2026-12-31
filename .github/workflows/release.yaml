@@ -1,9 +1,6 @@
 name: Releaser
 
-on:
-  push:
-    tags:
-      - "v*"
+on: workflow_dispatch
 jobs:
   upload-release:
     runs-on: ubuntu-latest
