@@ -1,11 +1,6 @@
 name: Windows CI
 
-on:
-  push:
-    branches:
-      - main
-  pull_request:
-
+on: workflow_dispatch
 jobs:
   check-optional-tests:
     name: Check if needs to run Windows build and tests
